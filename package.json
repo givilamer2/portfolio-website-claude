@@ -1,0 +1,35 @@
+{
+  "name": "jiaqi-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio + standardised CV export",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/export-cv.mjs",
+    "build:site": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "export:cv": "node scripts/export-cv.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/givilamer2/portfolio-website-claude.git"
+  },
+  "bugs": {
+    "url": "https://github.com/givilamer2/portfolio-website-claude/issues"
+  },
+  "homepage": "https://github.com/givilamer2/portfolio-website-claude#readme",
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.11",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/pixelify-sans": "^5.3.0",
+    "leaflet": "^1.9.4"
+  },
+  "private": true,
+  "type": "module"
+}

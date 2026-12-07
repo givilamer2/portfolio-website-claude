@@ -1,0 +1,251 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Jiaqi Zhao",
+    "label": "Business Information Technology student · Founder of Quality Builds",
+    "image": "/img/me.jpg",
+    "email": "givilamer2@gmail.com",
+    "phone": "+31 6 57237881",
+    "summary": "Business Information Technology student at the University of Twente (GPA 8.0/10). Since 2021 I have run Quality Builds, an online store for computer peripherals in Singapore, handling sourcing, supplier negotiation, marketing, customer service, accounting and logistics myself. On the technical side I mostly work on backends (Java, PostgreSQL) and write scripts to automate repetitive work; I build games in Unity and Godot in my spare time.",
+    "location": {
+      "city": "Enschede",
+      "countryCode": "NL"
+    },
+    "profiles": [
+      {
+        "network": "itch.io",
+        "url": "https://givilamer2.itch.io"
+      },
+      {
+        "network": "Quality Builds on Shopee",
+        "url": "https://shopee.sg/qualitybuilds"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Quality Builds",
+      "position": "Founder",
+      "url": "https://shopee.sg/qualitybuilds",
+      "location": "Singapore",
+      "startDate": "2021-04",
+      "summary": "Online store (sole proprietorship) selling mechanical keyboards, computer parts and peripherals in Singapore. It pays for my tuition in the Netherlands.",
+      "highlights": [
+        "Run the whole business: sourcing, supplier scouting and negotiation, pricing, accounting and customer service.",
+        "Design the product ads and listing images myself, and handle keyword / search optimisation on Shopee.",
+        "Official Keychron dealer in Singapore; also carry Akko. Best-selling listing has 3,000+ sales; shop rating 4.9/5.",
+        "Moved day-to-day fulfilment to a third-party logistics (3PL) provider in Singapore so the shop keeps running while I study abroad."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "FACTAY21 SSW × MUIC",
+      "position": "Cultural exchange — Thailand",
+      "startDate": "2021-08",
+      "endDate": "2021-08",
+      "summary": "SUTD Freshmore Asian Cross-curricular Trip (FACT) for the Science for a Sustainable World course, hosted by Mahidol University International College."
+    },
+    {
+      "organization": "Youth Expedition Project (YEP)",
+      "position": "Volunteering trip — Vietnam",
+      "startDate": "2023-01",
+      "endDate": "2023-01",
+      "summary": "Youth Expedition Project volunteering trip to Vietnam."
+    },
+    {
+      "organization": "Mountaineering training — India",
+      "position": "Mountaineering training — India",
+      "startDate": "2023-05",
+      "endDate": "2023-05",
+      "summary": "Mountaineering training in Manali, Himachal Pradesh, up in the Himalayas."
+    },
+    {
+      "organization": "DTI × UPM FACT 2023",
+      "position": "Cultural exchange — Indonesia",
+      "startDate": "2023-07",
+      "endDate": "2023-07",
+      "summary": "SUTD Freshmore Asian Cross-curricular Trip (FACT) tied to the Design Thinking and Innovation course."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Twente",
+      "url": "https://www.utwente.nl/en/education/bachelor/programmes/business-information-technology/",
+      "area": "Computer science & business management",
+      "studyType": "BSc Business Information Technology",
+      "startDate": "2024-09",
+      "score": "Current GPA 8.0 / 10",
+      "courses": [
+        "Hybrid degree combining computer science and business management.",
+        "Won the Best Student Website Project award in Module 4 (backend: Java + PostgreSQL)."
+      ]
+    },
+    {
+      "institution": "Singapore University of Technology and Design",
+      "url": "https://www.sutd.edu.sg/education/undergraduate/special-programmes/step/overview/",
+      "area": "Integrated bachelor + MSc Technology Entrepreneurship track (scholarship)",
+      "studyType": "STEP — SUTD Technology Entrepreneurship Programme",
+      "startDate": "2021-09",
+      "endDate": "2022-09",
+      "courses": [
+        "Completed one year of a competitive entrepreneurship programme tied to a masters track, then left to study overseas.",
+        "Took part in Global Game Jam Singapore 2022 and SUTD cultural exchange trips (FACT)."
+      ]
+    },
+    {
+      "institution": "Pioneer Junior College",
+      "area": "",
+      "studyType": "GCE A-Levels",
+      "startDate": "2016-01",
+      "endDate": "2018-12",
+      "courses": [
+        "Symphonic Band (2016–2018), band secretary in 2017 and 2018.",
+        "Represented the school in the National Coding Championships and maths olympiads."
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Best Student Website Project — Winner · most impactful member",
+      "date": "2026-04",
+      "awarder": "University of Twente",
+      "summary": "Best project award for the Module 4 web app. I built the backend (Java + PostgreSQL)."
+    },
+    {
+      "title": "Entrepreneurial Experience Edubadge — Awarded",
+      "date": "2026-06",
+      "awarder": "University of Twente",
+      "summary": "For opportunity exploration, business modelling, validation and pitching."
+    },
+    {
+      "title": "National Coding Championships — 1st team placing (local event) · finalist",
+      "date": "2018-03",
+      "awarder": "NUS, Singapore",
+      "summary": "Python competition to program the best fighting AI."
+    },
+    {
+      "title": "Singapore Mathematical Olympiad — Honourable Mention (Open Section)",
+      "date": "2018",
+      "awarder": "Singapore Mathematical Society",
+      "summary": "Open section of the national maths olympiad."
+    },
+    {
+      "title": "Australian Mathematics Competition — Credit (Senior Division)",
+      "date": "2018",
+      "awarder": "Australian Mathematics Trust",
+      "summary": "Year 12, senior division."
+    }
+  ],
+  "projects": [
+    {
+      "name": "UTwente Module 4 website project",
+      "startDate": "2026-02",
+      "endDate": "2026-04",
+      "description": "Team web application built during the 4th module of the BIT bachelor. I was in charge of the backend.",
+      "highlights": [
+        "Backend in Java (Tomcat) with a PostgreSQL database; frontend in HTML/CSS/JS and Vue.js.",
+        "Won the Best Student Website Project award; I was named the most impactful team member."
+      ]
+    },
+    {
+      "name": "Snowball Brawl — Global Game Jam Singapore 2022",
+      "startDate": "2022-01",
+      "endDate": "2022-02",
+      "description": "A 1v1 local snowball fight made in a weekend at Global Game Jam Singapore.",
+      "highlights": [],
+      "url": "https://givilamer2.itch.io/snowball-brawl"
+    }
+  ],
+  "skills": [
+    {
+      "name": "E-commerce & retail",
+      "level": "Expert",
+      "keywords": [
+        "Business strategy",
+        "Sourcing",
+        "Negotiation",
+        "Marketing & ad design",
+        "SEO / keyword optimisation",
+        "Social media",
+        "Accounting",
+        "Retail logistics",
+        "Cost optimisation"
+      ]
+    },
+    {
+      "name": "Web development",
+      "level": "Advanced",
+      "keywords": [
+        "Java",
+        "Tomcat",
+        "PostgreSQL",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Vue.js",
+        "Agile / Scrum"
+      ]
+    },
+    {
+      "name": "Tools & automation",
+      "level": "Advanced",
+      "keywords": [
+        "Excel & Power Query",
+        "Python",
+        "PowerShell / CMD scripting",
+        "Web scraping",
+        "Building & repairing PCs"
+      ]
+    },
+    {
+      "name": "Game development",
+      "level": "Basic",
+      "keywords": [
+        "Unity",
+        "Godot",
+        "Pixel art"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native / bilingual"
+    },
+    {
+      "language": "Chinese (Mandarin)",
+      "fluency": "Intermediate"
+    },
+    {
+      "language": "Dutch",
+      "fluency": "Beginner (A1)"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Games",
+      "keywords": [
+        "Strategy games (MOBA, RTS, RPG, board games); reached Immortal rank in Dota 2."
+      ]
+    },
+    {
+      "name": "Space",
+      "keywords": [
+        "Space exploration, particularly self-sustaining habitats."
+      ]
+    },
+    {
+      "name": "Nature",
+      "keywords": [
+        "Nature, animals and renewable energy."
+      ]
+    },
+    {
+      "name": "Cooking",
+      "keywords": [
+        "Cooking — a new recipe every week."
+      ]
+    }
+  ]
+}
